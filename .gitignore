@@ -1,0 +1,6 @@
+*.db 
+*.sqlite3 
+secret.key 
+.env 
+__pycache__/ 
+*.pyc
